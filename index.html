@@ -1,223 +1,188 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><title>Ahmed TV - بنك الألعاب - معبد دندرة</title><link rel="manifest" href="manifest.json"><style>
-*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:manipulation} html,body{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none} h1,h2,h3,p,div{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
-body{background:#4A2C0A;padding-left:32px !important;padding-right:32px !important;overflow-x:hidden !important;max-width:100vw !important;font-family:Arial,sans-serif;padding:8px 6px; width:88% !important; max-width:340px !important; margin:0 auto !important;overflow-x:hidden}
-h1{color:#FFE066;text-align:center;font-size:42px;margin:10px 0 2px}
-h2{color:#FF8C00;text-align:center;font-size:28px;margin-bottom:14px}
-.grid{display:flex;flex-direction:column;gap:14px;align-items:center;max-width:100%;overflow-x:hidden}
-.game-card{background:#7A3B12;border:3px solid #FFD700;border-radius:28px;height:auto !important;min-height:260px;padding-left:6px !important;padding-right:6px !important;padding-top:8px !important;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding-top:18px;padding-bottom:22px;text-decoration:none;padding:8px 6px; width:88% !important; max-width:340px !important; margin:0 auto !important;box-shadow:0 0 0 2px #FF8C00,0 0 22px rgba(255,215,0,.7)}
-.game-card:nth-child(4n+1){background:#7A3B12} .game-card:nth-child(4n+2){background:#8B5A00} .game-card:nth-child(4n+3){background:#A0522D} .game-card:nth-child(4n){background:#6B3A0A}
-.game-thumb{font-size:44px !important;line-height:1;text-align:center;display:flex;flex-wrap:wrap !important;justify-content:center;align-items:center;gap:2px;white-space:normal !important; flex-wrap:wrap !important;max-width:100%;}
-.game-thumb img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #FFD700}
-.game-card h3{color:#FFE9A8;font-size:30px;font-weight:900;text-align:center;line-height:1.2}
-.game-card p{background:#FFD700;color:#4A2C0A;font-size:18px;font-weight:700;text-align:center;padding:7px 12px;border-radius:14px;line-height:1.3}
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1A0B2E"><title>بنك الالعاب - </title><style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+body{background:#1A0B2E;background-attachment:fixed;background-image:radial-gradient(120px 120px at 10% 15%, rgba(255,0,255,.25), transparent),radial-gradient(150px 150px at 90% 30%, rgba(0,150,255,.25), transparent),radial-gradient(100px 100px at 50% 60%, rgba(255,215,0,.18), transparent),radial-gradient(90px 90px at 80% 85%, rgba(255,100,0,.18), transparent),radial-gradient(2px 2px at 5% 10%, #fff 100%, transparent),radial-gradient(1px 1px at 15% 40%, #FFD700 100%, transparent),radial-gradient(3px 3px at 30% 20%, #fff 100%, transparent),radial-gradient(2px 2px at 50% 10%, #FF8C00 100%, transparent),radial-gradient(1px 1px at 70% 30%, #fff 100%, transparent),radial-gradient(4px 4px at 85% 15%, #FFD700 100%, transparent),radial-gradient(2px 2px at 90% 60%, #fff 100%, transparent),radial-gradient(1px 1px at 10% 80%, #FFD700 100%, transparent),radial-gradient(3px 3px at 40% 90%, #fff 100%, transparent),radial-gradient(80px 80px at 20% 50%, rgba(255,0,255,.15) 100%, transparent),radial-gradient(100px 100px at 80% 70%, rgba(0,100,255,.15) 100%, transparent);background-attachment:fixed;background-image:radial-gradient(120px 120px at 10% 15%, rgba(255,0,255,.25), transparent),radial-gradient(150px 150px at 90% 30%, rgba(0,150,255,.25), transparent),radial-gradient(100px 100px at 50% 60%, rgba(255,215,0,.18), transparent),radial-gradient(90px 90px at 80% 85%, rgba(255,100,0,.18), transparent),radial-gradient(1px 1px at 10% 20%, #fff 100%, transparent),radial-gradient(1px 1px at 80% 10%, #FFD700 100%, transparent),radial-gradient(2px 2px at 50% 60%, #fff 100%, transparent),radial-gradient(1px 1px at 30% 80%, #FFD700 100%, transparent);font-family:system-ui;color:#fff;overflow-x:hidden}
+#splash{position:fixed;inset:0;background:#1A0B2E;background-attachment:fixed;background-image:radial-gradient(120px 120px at 10% 15%, rgba(255,0,255,.25), transparent),radial-gradient(150px 150px at 90% 30%, rgba(0,150,255,.25), transparent),radial-gradient(100px 100px at 50% 60%, rgba(255,215,0,.18), transparent),radial-gradient(90px 90px at 80% 85%, rgba(255,100,0,.18), transparent),radial-gradient(2px 2px at 20% 30%, #fff 100%, transparent),radial-gradient(2px 2px at 80% 20%, #FFD700 100%, transparent);z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1vh;text-align:center}
+#splash img{width:140px;height:140px;border-radius:50%;border:4px solid #FFD700;box-shadow:0 0 30px #FFD700}
+#splash h1{color:#FFD700;font-size:7vh;font-weight:900}
+#splash h2{color:#fff;font-size:5vh;font-weight:900}
+#splash h3{color:#FFD700;font-size:6vh;font-weight:900}
+.space-header{position:relative;z-index:1;text-align:center;padding:20px 10px 10px}
+.space-header .planets{font-size:42px;letter-spacing:8px}
+.space-header h1{color:#FFD700;font-size:44px;font-weight:900;text-shadow:0 0 20px #FFD700}
+.space-header h2{color:#fff;font-size:28px;font-weight:900}
+.gold-strip{background:linear-gradient(90deg,#FFD700,#FF8C00,#FFD700);color:#1A0B2E;font-size:20px;font-weight:900;text-align:center;padding:8px;border-radius:20px;margin:10px}
+.banner-wrap{margin:10px;border:3px solid #FFD700;border-radius:24px;overflow:visible;box-shadow:0 0 25px #FFD700}
+.banner-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding:14px}
+.planet-card{overflow:visible;border-radius:22px;background:linear-gradient(145deg,#2A1A4E,#3A2A6E);border:2px solid #FFD700;border-radius:22px;padding:16px 10px 12px;text-align:center;text-decoration:none;color:#fff;box-shadow:0 0 18px rgba(255,215,0,.5);position:relative;overflow:visible}
+.planet-card:before{content:"✦";position:absolute;top:6px;left:10px;color:#FFD700;font-size:16px}
+.card-name{font-size:11px;font-weight:900;color:#FFD700;text-align:center;margin-bottom:6px;white-space:nowrap;overflow:hidden}.planet{width:64px;height:64px;margin:0 auto 8px;background:radial-gradient(circle at 30% 30%, #FFD700, #FF8C00, #2A1A4E);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;white-space:nowrap;line-height:1;box-shadow:0 0 20px #FFD700, inset -8px -8px 15px rgba(0,0,0,.5)}
+.planet-card h3{font-size:16px;white-space:normal;overflow:visible;font-weight:900;color:#FFD700;line-height:1.3}
+.planet-card p{font-size:12px;white-space:normal;overflow:visible;color:#E6E6FF;line-height:1.4;margin-top:4px}
 
 
-#splash{position:fixed;inset:0;background:#4A2C0A;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1vh;padding:1vh;text-align:center;overflow:hidden;height:100vh}
-#splash .biglogo{width:28vh;height:28vh;border-radius:50%;object-fit:cover;border:4px solid #FFD700;display:block}
-#splash h1{color:#FFE066;font-size:7vh;font-weight:900;line-height:1.1;white-space:nowrap;margin:1vh 0 0}
-#splash h2{color:#FFE066;font-size:6vh;font-weight:900;line-height:1.2;white-space:nowrap;margin:0}
-#splash h3{color:#FFE9A8;font-size:6vh;font-weight:900;line-height:1.2;white-space:nowrap;margin:0}
-#splash h4{color:#FFE066;font-size:7vh;font-weight:900;line-height:1.2;white-space:nowrap;margin:0}
-#splash .card-name{display:none}
-.card-name{color:#FFE066;font-size:14px;font-weight:900;text-align:center;line-height:1.2;white-space:nowrap}
-
-.phara-strip{background:linear-gradient(90deg,#FFD700,#FF8C00,#FFD700);color:#4A2C0A;font-size:22px;font-weight:900;text-align:center;padding:8px 4px;border-top:3px solid #FFD700;border-bottom:3px solid #FFD700;letter-spacing:2px;white-space:nowrap;overflow:hidden}
-.pyramid-top{width:0;height:0;border-left:28px solid transparent;border-right:28px solid transparent;border-bottom:22px solid #FFD700;margin:0 auto -2px}
-.pyramid-wrap{text-align:center;background:linear-gradient(180deg,#6B3A0A,#4A2C0A);padding:10px 6px 6px;border:3px solid #FFD700;border-radius:24px 24px 18px 18px;margin:10px 6px}
-.eye{font-size:36px;text-align:center}
-.game-card{position:relative;overflow:hidden}
-
-
-.gold-frame{border:3px solid #FFD700;box-shadow:0 0 0 2px #FF8C00,0 0 22px rgba(255,215,0,.7)}
+.planet-card{position:relative;padding-top:30px;padding-bottom:30px;border-radius:28px 28px 20px 20px}
 
 
 
+.planet-card{position:relative;margin-top:22px;margin-bottom:22px}
+.planet-card::before{content:"";position:absolute;top:-20px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:22px solid transparent;border-right:22px solid transparent;border-bottom:22px solid #FFD700;z-index:2}
+.planet-card::after{content:"";position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);width:44px;height:18px;background:#FFD700;clip-path:polygon(0 0,100% 0,80% 100%,20% 100%);z-index:2}
+
+.flame{position:absolute;bottom:-38px;left:50%;transform:translateX(-50%) rotate(180deg);font-size:22px;z-index:2}
+.planet-card{margin-bottom:42px}
+
+.sprinkle{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.sprinkle span{position:absolute;font-size:14px;opacity:.7}
+</style></head><body oncontextmenu="return false"><div class="sprinkle"><span style="top:5%;left:8%">⭐</span><span style="top:12%;left:85%">🪐</span><span style="top:20%;left:15%">✦</span><span style="top:28%;left:90%">🌟</span><span style="top:35%;left:5%">☄️</span><span style="top:42%;left:92%">⭐</span><span style="top:50%;left:12%">🌙</span><span style="top:58%;left:88%">✦</span><span style="top:65%;left:6%">🪐</span><span style="top:72%;left:93%">⭐</span><span style="top:80%;left:10%">🌟</span><span style="top:88%;left:86%">☄️</span><span style="top:95%;left:20%">✦</span><span style="top:15%;left:50%">⭐</span><span style="top:45%;left:45%">🌌</span><span style="top:75%;left:55%">🪐</span><span style="top:8%;left:65%">✦</span><span style="top:60%;left:30%">⭐</span></div>
+<div id="splash"><img src="logo.png"><h1>Ahmed TV</h1><h2>أحمد عبدالعزيز</h2><h3>مرحبا بك فى</h3><h3 style="color:#FFD700;font-size:7vh">بنك الألعاب</h3></div><script>setTimeout(function(){var s=document.getElementById('splash');if(s)s.style.display='none'},3000);</script>
+<div class="banner-wrap"><img src="banner.png"></div><div class="space-header"><div class="planets">🪐 🌟 🚀 🌙 ⭐</div><h1>مرحبا بك فى</h1><h1>بنك الألعاب</h1></div>
+<div class="gold-strip">أحمد عبدالعزيز - Ahmed TV</div>
 
 
+<div class="grid"><a class="planet-card" href="games/flags/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🌍🌎🌏</div><h3>خمن علم الدولة</h3><p>اعرف الدول من أعلامها</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/city/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏬🏘️🏙️🏢</div><h3>بناء المدينة</h3><p>انت العمدة! ابني 6 مباني وكبر مدينتك!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/saher/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🧙🪄🎩</div><h3>لعبة الساحر</h3><p>الأرنب مستخبي في أنهي قبعة؟ ركز وخمن صح!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/sky-flags/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🇪🇬🇺🇸🇧🇷🇫🇷🇩🇪🇬🇧🇮🇹🇰🇷</div><h3>أعلام من السماء</h3><p>اضغط على الأعلام بسرعة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/virus-doctor/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet"><img src="logo.png" onerror="this.onerror=null;this.src='https://ahmed-tv.github.io/My-games/logo.png'" alt=""></div><h3>أحمد دكتور الفيروسات</h3><p>عالج العيانين قبل الفيروس!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/mohaqiq/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🕵️🔦👮‍♀️</div><h3>لعبة المحقق</h3><p>جريمة حصلت! اجمع الأدلة واعرف مين المجرم!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/pyramid-big/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">◬◬◬</div><h3>بناء الهرم الكبير</h3><p>نزل الحجر صح - وابني الهرم كله!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/kon-kelma/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">✍️كلمة</div><h3>كون الكلمة</h3><p>رتب الحروف وكون الكلمة الصح! أكتر من 200 كلمة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/makhba/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">👨‍👦🏃‍♂️🚪</div><h3>لعبة المخبأ</h3><p>أحمد مستخبي فين؟ دور عليه في 6 أبواب قبل الوقت!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/hazar-beit/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏠</div><h3>حزر فزر الحاجات في البيت</h3><p>ايه هو؟ شوف الاستخدام واحزر الحاجة - 100 حاجة</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/mizan/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">⚖️</div><h3>لعبة الميزان</h3><p>فكر - انهي كفة أتقل؟ - 100 سؤال - 10 مراحل!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/memory/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">💡⁉️</div><h3>لعبة الذاكرة</h3><p>قلّب الكروت وطابق الأزواج</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/chess-pro/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">♔♚♕♛♖♜</div><h3>شطرنج الأبطال</h3><p>العب شطرنج الأبطال ضد الكمبيوتر - واكسب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/yoyo-hazem/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🧒🧒</div><h3>لعبة يويو وحازم</h3><p>لعبة تحدي بين يويو وحازم</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/monster/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🐲🏃</div><h3>مطاردة الوحش</h3><p>اهرب من الوحش واجمع الجواهر - 10 مراحل!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/tager/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">💰💵🛒</div><h3>لعبة التاجر</h3><p>اشتري رخيص وبيع غالي! جمع فلوس أكتر في 60 ثانية!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/billiard/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">➄➅🎱➆➈</div><h3>البلياردو</h3><p>بلياردو الأبطال - دخل الكور بأقل ضربات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/iq/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🧐🤔🤨</div><h3>تحدي الذكاء</h3><p>200 سؤال من غير تكرار!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/hazar-riyada/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏆⚽</div><h3>حزر فزر الرياضات</h3><p>شوف الأدوات واحزر الرياضة - 100 رياضة مختلفة</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/castle/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏰🤴</div><h3>مغامرة القلعة</h3><p>نط ولم المفاتيح وادخل القلعة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/lucky/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎡💰⭐</div><h3>حظك اليوم</h3><p>لف عجلة الحظ واكتشف بختك</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/bowling/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎳</div><h3>البولينج</h3><p>وقّع كل القوارير واكسب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/scientists/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🔬</div><h3>تاريخ العلماء في العالم</h3><p>رحلة عبر عقول العظماء!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/mostashfa/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏥</div><h3>لعبة المستشفى</h3><p>انت الدكتور! اقرا الأعراض وعالج 12 مريض!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/kanz/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🗺️</div><h3>لعبة الكنز</h3><p>دور على الكنز في 9 صناديق! خلي بالك من الوحش!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/egypt-stars/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">👟⚽</div><h3>نجوم مصر 80</h3><p>حلل شخصية اللاعب وخمن مين هو!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/space/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🚀</div><h3>صواريخ </h3><p>اضرب النيازك واجمع النجوم!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/1001-nights/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🪄🌙🧞</div><h3>فوازير ألف ليلة وليلة</h3><p>30 فزورة عن عالم الخيال!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/ramadan-fouad/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🌙🐱🦜</div><h3>فوازير عم فؤاد</h3><p>30 فزورة عن الحيوانات والطيور!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/ramadan-abdo/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🌙🍎🍇🍓</div><h3>فوازير جدو عبدو</h3><p>30 فزورة عن الفواكه والخضروات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/fatouta-movies/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎭🎬🌙</div><h3>فوازير فطوطة - أفلام وممثلين</h3><p>30 فزورة سينمائية!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/ramadan-nelly/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎁🌙</div><h3>فوازير رمضان - نيلي</h3><p>30 فزورة جديدة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/ramadan-quiz/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">⭐🌙</div><h3>فوازير رمضان - شيريهان</h3><p>30 فزورة رمضانية!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/matam/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">👨‍🍳🍔🏠</div><h3>لعبة المطعم</h3><p>انت الشيف! جهز طلب الزبون بسرعة قبل الوقت!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/proverbs/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🗣️📜🌙</div><h3>فوازير الأمثال الشعبية</h3><p>30 مثل شعبي شهير!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/logos/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏅🏆❓🏷️</div><h3>خمن الشعار</h3><p>اعرف النادي من علمه ومواصفاته!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/jari-sahara/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏃🌵🏜️</div><h3>لعبة الجري - مغامرة الصحراء</h3><p>اجري في الصحراء ونط من الصبار واجمع العملات الذهبية!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/cards/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🂠🃁🃏🃑🂮</div><h3>الكوتشينة</h3><p>طابق الأزواج! افتح كرتين وطابق نفس الرقم واللون!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/football-stars/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">⚽🏆👑</div><h3>مشاهير الكرة</h3><p>اكشف الصورة وخمن اللاعب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/runner-pro/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏃🏃‍♀️🏃‍♂️🏃</div><h3>جري الأبطال</h3><p>اجري ونط من الحواجز واجمع العملات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/lifeguard/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet"><img src="logo.png" onerror="this.onerror=null;this.src='https://ahmed-tv.github.io/My-games/logo.png'" alt=""></div><h3>أحمد المنقذ</h3><p>ارمي العوامة وانقذ اللي بيغرق!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/travel-wheel/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">✈️🧳🎡</div><h3>عجلة السفر</h3><p>اكتشف وجهتك المستقبلية!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/binaa/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏗️</div><h3>لعبة البناء</h3><p>حرك الرافعة وظبط الحبل وابني أعلى برج - 3 مراحل</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/physics/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">⚡⚛️🔬🧲</div><h3>لعبة الفيزياء</h3><p>تحدي الفيزياء • من نيوتن لأينشتاين!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/biology/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🦠🧬🍃</div><h3>لعبة الأحياء</h3><p>تحدي الأحياء • من دارون لمندل!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/chemistry/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🌡️🧪⚗️</div><h3>لعبة الكيمياء</h3><p>تحدي الكيمياء • من جابر بن حيان لمندليف!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/math/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">➕➖✖️➗</div><h3>لعبة الرياضيات</h3><p>تحدي الرياضيات • من الخوارزمي لفيثاغورس!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/history/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏛️📜🏺</div><h3>لعبة التاريخ</h3><p>تحدي التاريخ • تاريخ مصر السهل!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/geography/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🌐</div><h3>لعبة الجغرافيا</h3><p>تحدي الجغرافيا • عواصم ودول وبحار!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/geometry/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">📐</div><h3>لعبة الهندسة</h3><p>تحدي الهندسة • أشكال وزوايا ومساحات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/universe/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🌌</div><h3>لعبة </h3><p>تحدي • فضاء وكواكب ونجوم!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/autobus/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🚌</div><h3>أتوبيس كومبليت</h3><p>اكتب إجابة تبدأ بالحرف!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/pingpong/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏓</div><h3>بينج بونج</h3><p>اكسب الكمبيوتر في بينج بونج!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/predict-card/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🃏</div><h3>توقع الكارت</h3><p>هل الكارت القادم أعلى أم أقل؟ توقع صح واكسب النقطة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/volcano/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🌋</div><h3>الهروب من البركان</h3><p>اهرب من الحمم واجمع النجوم!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/hazar-mihan/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎤💼🛠️🩺</div><h3>حزر فزر المهن</h3><p>شوف الأدوات واحزر المهنة - 100 مهنة مختلفة</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/neshan/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎯🏆🎯🎯</div><h3>لعبة النيشان</h3><p>صوّب ونشّن صح!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/cooking-women/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">👩‍🍳👩‍🍳🍲👩‍🍳</div><h3>لعبة الطبيخ للسيدات</h3><p>تحدي الطبيخ • أكلات مصرية وحلويات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/ludo/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎲</div><h3>اللودو</h3><p>لعبة العيلة - وصل للنهاية الأول واكسب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/flappy/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🐦</div><h3>لعبة الطائر</h3><p>طير بين الأنابيب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/fruit/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🍉💣🥝</div><h3>تقطيع الفواكه</h3><p>قطّع الفاكهة اللي بتطير - اوعى القنبلة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/hazar-madrasa/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏫</div><h3>حزر فزر أي حاجة في المدرسة</h3><p>ايه هو؟ شوف الصورة والأدوات واحزر - 100 حاجة</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/breakout/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🧱</div><h3>تكسير الطوب</h3><p>كسر كل الطوب بالمضرب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/xo/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">❌⭕</div><h3>لعبة X-O</h3><p>تحدى الكمبيوتر!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/domino/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🁫🁫🎴🁫🁫</div><h3>الدومينو</h3><p>أشهر لعبة قهاوي في مصر - العب ضد الكمبيوتر!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/boxing/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🥊👊💪🤜</div><h3>لعبة الملاكمة</h3><p>أحمد ضد الكمبيوتر - اضرب واكسب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/spot-diff/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🕵️‍♀️🖼️↔️🖼️</div><h3>الفرق بين الصورتين</h3><p>ركز واكتشف الاختلافات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/slot/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎰</div><h3>ماكينة الحظ</h3><p>لف وجرب حظك واكسب الجايزة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/pizza/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🍕</div><h3>لعبة البيتزا</h3><p>اعمل البيتزا بسرعة قبل ما الزبون يمشي!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/snakes-ladders/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🪜🐍</div><h3>السلم والثعبان</h3><p>العب ووصل للـ 100!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/puzzle/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🧩</div><h3>لعبة البازل</h3><p>رتب الأرقام من 1 لـ 8!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/penalty/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">⚽</div><h3>ركلات الترجيح</h3><p>سجل 5 أهداف!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/basketball/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏀</div><h3>رمي السلة</h3><p>سجل أكتر عدد من الأهداف!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/jari-neon/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🤸🏃‍♂️🤾🤸‍♂️</div><h3>الجري والقفز</h3><p>اجري في مدينة النيون واقفز فوق الحواجز</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/hazar-aklat/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🍽️</div><h3>حزر فزر الأكلات</h3><p>ايه هو؟ شوف المكونات واحزر الأكلة - 100 أكلة</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/target/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏹🎯🏹</div><h3>التصويب على الأعداء</h3><p>دوس على البالونات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/coloring/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🖌️🎨🖍️</div><h3>تلوين الأشكال</h3><p>لون الرسمة بألوانك!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/memory-numbers/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">1️⃣2️⃣3️⃣4️⃣</div><h3>ذاكرة الأرقام</h3><p>اختبر قوة ذاكرتك!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/war-cards/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">♤♡♢♧</div><h3>حرب الكوتشينة</h3><p>أنت ضد الكمبيوتر! الكارت الأعلى بيكسب النقطة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/burger/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🍔</div><h3>تحضير البرجر</h3><p>جهز البرجر بالترتيب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/planets/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">☀️🔴🟠🪐</div><h3>ترتيب الكواكب</h3><p>رتب الكواكب من الشمس!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/astronaut/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet"><img src="logo.png" onerror="this.onerror=null;this.src='https://ahmed-tv.github.io/My-games/logo.png'" alt=""></div><h3>أحمد رائد </h3><p>انقذ رواد واضرب الكائن الفضائي!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/sliding-puzzle/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🖼️</div><h3>تجميع الصورة</h3><p>رتب الصور الفنية!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/dino-ball/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🦖⚽</div><h3>الديناصور المتكور</h3><p>ديناصور كورة بيلم البيض الملون وبيهرب من الديناصور الكبير!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/build-house/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏠</div><h3>بناء منزل</h3><p>ابنِ أطول منزل!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/fishing/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎣🐟🐠</div><h3>صيد السمك</h3><p>اصطاد أكتر سمك!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/speed-tap/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">⚡</div><h3>اختبر سرعتك</h3><p>دوس أسرع عدد من المرات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/chess/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">♟️♞♜♛♚</div><h3>لعبة الشطرنج</h3><p>العب مع صاحبك!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/cooking/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🍳</div><h3>لعبة الطبخ</h3><p>جهز الأطباق بالترتيب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/moto-racer/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏁🏍️🏍️🏍️</div><h3>لعبة الموتوسيكلات</h3><p>تفادى العربيات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/helicopter/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🚁🔥🚁🚁</div><h3>لعبة الهليكوبتر</h3><p>طير وتفادى العقبات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/wrestling/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🤼👹💪</div><h3>لعبة المصارعة</h3><p>أحمد ضد الوحش - اصارع واكسب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/mines/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🧨💣💣🔥</div><h3>الألغام</h3><p>فجر الألغام من غير ما تنفجر!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/ghost/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">👻</div><h3>صائد الأشباح</h3><p>اصطاد الأشباح قبل ما تختفي - وابعد عن القنابل!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/balloons/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎈🎈🎈🎈</div><h3>فرقعة البالونات</h3><p>فرقع أكتر بالونات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/categories/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">📝</div><h3>لعبة الفئات</h3><p>اكتب إجابة تبدأ بالحرف!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/tetris/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🅃🅻🟦</div><h3>التتريس</h3><p>رص المكعبات واملى سطر كامل - واكسب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/maze/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🔲🌀🎮</div><h3>لعبة المتاهة</h3><p>اطلع من المتاهة بسرعة قبل ما الوقت يخلص!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/hazar-arabiyat/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🚘</div><h3>حزر فزر العربيات</h3><p>ايه هي؟ شوف وش العربية والمواصفات واحزرها - 100 عربية</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/cats-memory/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🐱❓🐱🐱</div><h3>ذاكرة القطط</h3><p>طابق القطط!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/diver/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🤿🦈🤿🐳</div><h3>الغواص</h3><p>اجمع اللولي وابعد عن القرش - 20 مرحلة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/animals/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🦁🐯🐘❓</div><h3>خمن الحيوان</h3><p>اسمع الصوت وخمن!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/war/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🪖🛡️💣</div><h3>لعبة حرب</h3><p>دمر الأعداء!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/hazar-adawat/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🪒🧰✂️🪛</div><h3>حزر فزر الأدوات</h3><p>ايه هو؟ شوف الاستخدام واحزر الأداة - 100 أداة</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/candy-basket/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🧺</div><h3>سلة الحلوى</h3><p>حرك السلة ولم الحلوى!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/cheese-runner/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🐭🐀🧀🐀</div><h3>الفأر والجبنة</h3><p>اجمع الجبنة وابعد عن القطط!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/farm/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🌾</div><h3>مزرعة أحمد</h3><p>ازرع واسقي واحصد واطرد الغراب!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/tawla/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎲🎲</div><h3>الطاولة</h3><p>أشهر لعبة في مصر - العب ضد الكمبيوتر!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/hazar-hayawanat/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🦁🦓🐘🦌</div><h3>حزر فزر الحيوانات</h3><p>ايه هو؟ شوف الصورة والأدوات واحزر الحيوان - 100 حيوان</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/womens-health/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">👩💗🩺👩</div><h3>لعبة صحة المرأة</h3><p>تحدي صحة المرأة • تغذية ووقاية وصحة عامة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/hazar-dowal/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">❓🇪🇬🌍❓</div><h3>حزر فزر الدول</h3><p>ايه هي؟ شوف العلم والمواصفات واحزر الدولة - 100 دولة</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/earth/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🌍↻</div><h3>لف الكوكب</h3><p>لف الأرض واجمع النجوم وابعد عن النيازك - 10 مراحل!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/kanz-fara3na/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">☥⚰️💎𓂀</div><h3>كنز الفراعنة</h3><p>احفر 3 مرات - ودور على 50 رمز فرعوني!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/pharaohs/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">𓆣𓋹𓁛𓀀𓅓𓇋</div><h3>أسئلة الفراعنة</h3><p>100 سؤال عن الحضارة الفرعونية!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/pyramid-target/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">▲▲▲</div><h3>بناء الهرم</h3><p>نزل الحجر جوه المربع وابني هرم بجد!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/logo-hero/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet"><img src="logo.png" onerror="this.onerror=null;this.src='https://ahmed-tv.github.io/My-games/logo.png'" alt=""></div><h3>أحمد بطل خارق</h3><p>انقذ الناس قبل الوحش!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/countries/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🗺️🌐🧭📍</div><h3>لعبة الدول</h3><p>780 سؤال • العاصمة والعملة والقارة والشهرة</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/ahmed-cars/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🚙🏎️🚕</div><h3>لعبة عربيات أحمد</h3><p>اهرب من العربيات واجمع النجوم والبنزين!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/ahmed-run/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏃‍♂️🏁</div><h3>لعبة الجري والمغامرة</h3><p>اجري على مهلك ولم العملات!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/minecraft/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🧱</div><h3>لعبة البناء والتكسير</h3><p>اكسر وابني عالمك بنفسك!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/huroof/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">أ ب ت</div><h3>لعبة الحروف الطايرة</h3><p>الحرف بيطير فوق - دوس على الصورة اللي بتبدأ بيه</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/train/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🚂</div><h3>سباق القطار</h3><p>سوق القطر وعدي بين القطرات ولم النجوم!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/ramadan/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏮🌙</div><h3>لعبة رمضان</h3><p>أحمد عبدالعزيز • رمضان كريم</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/car-chase/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🚌🚚🚑🚓</div><h3>مطاردة العربيات</h3><p>اهرب من العربيات ولم الفلوس ودوس بنزين!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/piano/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎹</div><h3>لعبة البيانو</h3><p>اعزف كل النوتات والأغاني!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/eye-test/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🕶️🔍👀</div><h3>اختبر نظرك</h3><p>لاقي المختلف قبل الوقت ما يخلص!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/foods/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🥘🍲🍛</div><h3>لعبة الأكلات</h3><p>200 سؤال • 40 أكلة مصرية • البلد والمكون والوجبة</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/candy/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🍬</div><h3>لعبة الحلوى</h3><p>وصل 3 زي بعض • 30 حركة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/colors-shapes/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🔻🔸🎨✨</div><h3>لعبة الألوان والأشكال</h3><p>200 سؤال • ألوان وخلط وأشكال!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/letters-words/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🔤✏️</div><h3>لعبة الحروف والكلمات</h3><p>200 سؤال • حروف وكلمات ومعاني!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/professions/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">👨‍⚕️👨‍🌾👨‍🔧👮‍♂️</div><h3>لعبة المهن</h3><p>200 سؤال • الأداة والمكان والمهمة</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/car3d/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏁🏎️🚗🏁</div><h3>سباق السيارات</h3><p>تفادى العربيات وسوق بسرعة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/cars/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🚗🚗🔧</div><h3>لعبة الخبرة في العربيات</h3><p>200 سؤال • البلد والموديل والشعار</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/sudoku/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🔢</div><h3>لعبة السودوكو</h3><p>3 مراحل • سهلة ومتوسطة وصعبة • رتب الأرقام وخلص الجدول</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/zakaa-300/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🧐💡</div><h3>لعبة الذكاء</h3><p>300 سؤال ذكاء • أرقام وألغاز وأشكال وكلمات</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/doctor/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🩺👨‍⚕️💉💊</div><h3>لعبة كلام في الطب</h3><p>اتعلم كلام الدكاترة واكسب ⭐</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/world-peace/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🤝🌍🕊️</div><h3>لعبة السلام العالمي</h3><p>100 سؤال عن السلام بين الشعوب • حمامة وسلام وتعايش!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/peace-wheel/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎡🤝🌍🕊️</div><h3>عجلة السلام العالمي</h3><p>لف العجلة واكتشف رسالتك للسلام والمحبة!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/peace-dove/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🕊️🌿🕊️</div><h3>حمام السلام</h3><p>اضغط على الحمام اللي بيطير • كل حمامة = +10 نقاط • 60 ثانية!</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/snake/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🐍🍎</div><h3>لعبة الثعبان</h3><p>كل تفاحة بتطول الثعبان وتزود النقاط</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/music/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🎶🎵🎼🎸</div><h3>لعبة الموسيقى</h3><p>دوس على النوتة في وقتها • بيانو حقيقي • كومبو 🔥</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/ahly/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🦅🔴</div><h3>النادي الأهلي</h3><p>300 سؤال • الجدد والأساطير • الأهلي فوق الجميع</p><div class="flame">🔥</div></a>
+<a class="planet-card" href="games/zamalek/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏹⚪</div><h3>نادي الزمالك</h3><p>300 سؤال • الجدد والأساطير • مدرسة الفن والهندسة</p><div class="flame">🔥</div></a>
+</div>
 
-.game-card{position:relative;padding-left:6px !important;padding-right:6px !important}
-
-body::before{content:"𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀";position:fixed;top:0;bottom:0;left:0;transform:translateZ(0);will-change:transform;width:40px;background:#4A2C0A;color:#FFD700;font-size:30px;text-shadow:0 0 8px #FFD700;line-height:1.5;text-align:center;padding-top:0;z-index:1;white-space:pre}
-body::after{content:"𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀\A𓆣\A𓋹\A𓅓\A𓇋\A𓆑\A𓀀\A𓁛\A𓂀";position:fixed;top:0;bottom:0;right:0;transform:translateZ(0);will-change:transform;width:40px;background:#4A2C0A;color:#FFD700;font-size:30px;text-shadow:0 0 8px #FFD700;line-height:1.5;text-align:center;padding-top:0;z-index:1;white-space:pre}
-.grid{position:relative;z-index:2}
-
-.game-card::before{content:"";position:absolute;top:10px;bottom:10px;left:-16px;width:10px;background:linear-gradient(180deg,#FFD700,#FF8C00,#FFD700);border:2px solid #FFD700;border-radius:6px}
-.game-card::after{content:"";position:absolute;top:10px;bottom:10px;right:-16px;width:10px;background:linear-gradient(180deg,#FFD700,#FF8C00,#FFD700);border:2px solid #FFD700;border-radius:6px}
-.game-card{position:relative;overflow:visible}
-
-
-
-
-.phara-sep{text-align:center;color:#FFD700;font-size:16px;letter-spacing:6px;margin:2px 0}
-
-
-
-
-
-.banner-wrap{position:relative;overflow:visible;margin:0;padding:0}
-.banner-wrap::before{content:"";position:absolute;top:8px;bottom:8px;left:-18px;width:12px;background:linear-gradient(180deg,#FFD700,#FF8C00,#FFD700);border:2px solid #FFD700;border-radius:6px;z-index:2}
-.banner-wrap::after{content:"";position:absolute;top:8px;bottom:8px;right:-18px;width:12px;background:linear-gradient(180deg,#FFD700,#FF8C00,#FFD700);border:2px solid #FFD700;border-radius:6px;z-index:2}
-</style></head><body oncontextmenu="return false"><div id="splash"><img class="biglogo" src="logo.png" onerror="this.onerror=null;this.src='https://ahmed-tv.github.io/My-games/logo.png'"><h1>Ahmed TV</h1><h2>أحمد عبدالعزيز</h2><h3>مرحبا بك فى</h3><h4>بنك الألعاب</h4></div><script>setTimeout(function(){var s=document.getElementById('splash');if(s) s.style.display='none'},3000);</script><div style="background:#FFD700;color:#4A2C0A;font-size:20px;font-weight:900;text-align:center;padding:6px 2px;border-radius:10px 10px 0 0;margin:10px 6px 0 6px;white-space:nowrap;overflow:hidden">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="pyramid-wrap"><div class="banner-wrap" style="text-align:center;padding:14px 10px 10px"><img src="banner.png" style="width:100%;max-width:420px;display:block;margin:0 auto 10px;border-radius:20px;border:3px solid #FFD700;"><h1 style="color:#FFE066;font-size:48px;line-height:1;margin:0">Ahmed TV</h1><h2 style="color:#FFE9A8;font-size:34px;line-height:1.2;margin:6px 0">أحمد عبدالعزيز</h2><h3 style="color:#FF8C00;font-size:30px;line-height:1.2;margin:0">مرحبا بك فى<br><span style="font-size:52px;color:#FFD700">بنك الألعاب</span></h3></div></div><div style="background:#FFD700;color:#4A2C0A;font-size:20px;font-weight:900;text-align:center;padding:6px 2px;border-radius:0 0 10px 10px;margin:0 6px 14px 6px;white-space:nowrap;overflow:hidden">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="grid"><a class="game-card" href="games/flags/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🌍🌎🌏</div><h3>خمن علم الدولة</h3><p>اعرف الدول من أعلامها</p></a>
-<a class="game-card" href="games/city/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏬🏘️🏙️🏢</div><h3>بناء المدينة</h3><p>انت العمدة! ابني 6 مباني وكبر مدينتك!</p></a>
-<a class="game-card" href="games/saher/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🧙🪄🎩</div><h3>لعبة الساحر</h3><p>الأرنب مستخبي في أنهي قبعة؟ ركز وخمن صح!</p></a>
-<a class="game-card" href="games/sky-flags/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🇪🇬🇺🇸🇧🇷🇫🇷🇩🇪🇬🇧🇮🇹🇰🇷</div><h3>أعلام من السماء</h3><p>اضغط على الأعلام بسرعة!</p></a>
-<a class="game-card" href="games/virus-doctor/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb"><img src="logo.png" onerror="this.onerror=null;this.src='https://ahmed-tv.github.io/My-games/logo.png'" alt=""></div><h3>أحمد دكتور الفيروسات</h3><p>عالج العيانين قبل الفيروس!</p></a>
-<a class="game-card" href="games/mohaqiq/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🕵️🔦👮‍♀️</div><h3>لعبة المحقق</h3><p>جريمة حصلت! اجمع الأدلة واعرف مين المجرم!</p></a>
-<a class="game-card" href="games/pyramid-big/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">◬◬◬</div><h3>بناء الهرم الكبير</h3><p>نزل الحجر صح - وابني الهرم كله!</p></a>
-<a class="game-card" href="games/kon-kelma/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">✍️كلمة</div><h3>كون الكلمة</h3><p>رتب الحروف وكون الكلمة الصح! أكتر من 200 كلمة!</p></a>
-<a class="game-card" href="games/makhba/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">👨‍👦🏃‍♂️🚪</div><h3>لعبة المخبأ</h3><p>أحمد مستخبي فين؟ دور عليه في 6 أبواب قبل الوقت!</p></a>
-<a class="game-card" href="games/hazar-beit/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏠</div><h3>حزر فزر الحاجات في البيت</h3><p>ايه هو؟ شوف الاستخدام واحزر الحاجة - 100 حاجة</p></a>
-<a class="game-card" href="games/mizan/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">⚖️</div><h3>لعبة الميزان</h3><p>فكر - انهي كفة أتقل؟ - 100 سؤال - 10 مراحل!</p></a>
-<a class="game-card" href="games/memory/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">💡⁉️</div><h3>لعبة الذاكرة</h3><p>قلّب الكروت وطابق الأزواج</p></a>
-<a class="game-card" href="games/chess-pro/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">♔♚♕♛♖♜</div><h3>شطرنج الأبطال</h3><p>العب شطرنج الأبطال ضد الكمبيوتر - واكسب!</p></a>
-<a class="game-card" href="games/yoyo-hazem/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🧒🧒</div><h3>لعبة يويو وحازم</h3><p>لعبة تحدي بين يويو وحازم</p></a>
-<a class="game-card" href="games/monster/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🐲🏃</div><h3>مطاردة الوحش</h3><p>اهرب من الوحش واجمع الجواهر - 10 مراحل!</p></a>
-<a class="game-card" href="games/tager/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">💰💵🛒</div><h3>لعبة التاجر</h3><p>اشتري رخيص وبيع غالي! جمع فلوس أكتر في 60 ثانية!</p></a>
-<a class="game-card" href="games/billiard/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">➄➅🎱➆➈</div><h3>البلياردو</h3><p>بلياردو الأبطال - دخل الكور بأقل ضربات!</p></a>
-<a class="game-card" href="games/iq/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🧐🤔🤨</div><h3>تحدي الذكاء</h3><p>200 سؤال من غير تكرار!</p></a>
-<a class="game-card" href="games/hazar-riyada/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏆⚽</div><h3>حزر فزر الرياضات</h3><p>شوف الأدوات واحزر الرياضة - 100 رياضة مختلفة</p></a>
-<a class="game-card" href="games/castle/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏰🤴</div><h3>مغامرة القلعة</h3><p>نط ولم المفاتيح وادخل القلعة!</p></a>
-<a class="game-card" href="games/lucky/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎡💰⭐</div><h3>حظك اليوم</h3><p>لف عجلة الحظ واكتشف بختك</p></a>
-<a class="game-card" href="games/bowling/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎳</div><h3>البولينج</h3><p>وقّع كل القوارير واكسب!</p></a>
-<a class="game-card" href="games/scientists/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🔬</div><h3>تاريخ العلماء في العالم</h3><p>رحلة عبر عقول العظماء!</p></a>
-<a class="game-card" href="games/mostashfa/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏥</div><h3>لعبة المستشفى</h3><p>انت الدكتور! اقرا الأعراض وعالج 12 مريض!</p></a>
-<a class="game-card" href="games/kanz/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🗺️</div><h3>لعبة الكنز</h3><p>دور على الكنز في 9 صناديق! خلي بالك من الوحش!</p></a>
-<a class="game-card" href="games/egypt-stars/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">👟⚽</div><h3>نجوم مصر 80</h3><p>حلل شخصية اللاعب وخمن مين هو!</p></a>
-<a class="game-card" href="games/space/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🚀</div><h3>صواريخ الفضاء</h3><p>اضرب النيازك واجمع النجوم!</p></a>
-<a class="game-card" href="games/1001-nights/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🪄🌙🧞</div><h3>فوازير ألف ليلة وليلة</h3><p>30 فزورة عن عالم الخيال!</p></a>
-<a class="game-card" href="games/ramadan-fouad/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🌙🐱🦜</div><h3>فوازير عم فؤاد</h3><p>30 فزورة عن الحيوانات والطيور!</p></a>
-<a class="game-card" href="games/ramadan-abdo/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🌙🍎🍇🍓</div><h3>فوازير جدو عبدو</h3><p>30 فزورة عن الفواكه والخضروات!</p></a>
-<a class="game-card" href="games/fatouta-movies/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎭🎬🌙</div><h3>فوازير فطوطة - أفلام وممثلين</h3><p>30 فزورة سينمائية!</p></a>
-<a class="game-card" href="games/ramadan-nelly/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎁🌙</div><h3>فوازير رمضان - نيلي</h3><p>30 فزورة جديدة!</p></a>
-<a class="game-card" href="games/ramadan-quiz/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">⭐🌙</div><h3>فوازير رمضان - شيريهان</h3><p>30 فزورة رمضانية!</p></a>
-<a class="game-card" href="games/matam/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">👨‍🍳🍔🏠</div><h3>لعبة المطعم</h3><p>انت الشيف! جهز طلب الزبون بسرعة قبل الوقت!</p></a>
-<a class="game-card" href="games/proverbs/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🗣️📜🌙</div><h3>فوازير الأمثال الشعبية</h3><p>30 مثل شعبي شهير!</p></a>
-<a class="game-card" href="games/logos/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏅🏆❓🏷️</div><h3>خمن الشعار</h3><p>اعرف النادي من علمه ومواصفاته!</p></a>
-<a class="game-card" href="games/jari-sahara/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏃🌵🏜️</div><h3>لعبة الجري - مغامرة الصحراء</h3><p>اجري في الصحراء ونط من الصبار واجمع العملات الذهبية!</p></a>
-<a class="game-card" href="games/cards/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🂠🃁🃏🃑🂮</div><h3>الكوتشينة</h3><p>طابق الأزواج! افتح كرتين وطابق نفس الرقم واللون!</p></a>
-<a class="game-card" href="games/football-stars/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">⚽🏆👑</div><h3>مشاهير الكرة</h3><p>اكشف الصورة وخمن اللاعب!</p></a>
-<a class="game-card" href="games/runner-pro/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏃🏃‍♀️🏃‍♂️🏃</div><h3>جري الأبطال</h3><p>اجري ونط من الحواجز واجمع العملات!</p></a>
-<a class="game-card" href="games/lifeguard/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb"><img src="logo.png" onerror="this.onerror=null;this.src='https://ahmed-tv.github.io/My-games/logo.png'" alt=""></div><h3>أحمد المنقذ</h3><p>ارمي العوامة وانقذ اللي بيغرق!</p></a>
-<a class="game-card" href="games/travel-wheel/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">✈️🧳🎡</div><h3>عجلة السفر</h3><p>اكتشف وجهتك المستقبلية!</p></a>
-<a class="game-card" href="games/binaa/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏗️</div><h3>لعبة البناء</h3><p>حرك الرافعة وظبط الحبل وابني أعلى برج - 3 مراحل</p></a>
-<a class="game-card" href="games/physics/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">⚡⚛️🔬🧲</div><h3>لعبة الفيزياء</h3><p>تحدي الفيزياء • من نيوتن لأينشتاين!</p></a>
-<a class="game-card" href="games/biology/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🦠🧬🍃</div><h3>لعبة الأحياء</h3><p>تحدي الأحياء • من دارون لمندل!</p></a>
-<a class="game-card" href="games/chemistry/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🌡️🧪⚗️</div><h3>لعبة الكيمياء</h3><p>تحدي الكيمياء • من جابر بن حيان لمندليف!</p></a>
-<a class="game-card" href="games/math/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">➕➖✖️➗</div><h3>لعبة الرياضيات</h3><p>تحدي الرياضيات • من الخوارزمي لفيثاغورس!</p></a>
-<a class="game-card" href="games/history/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏛️📜🏺</div><h3>لعبة التاريخ</h3><p>تحدي التاريخ • تاريخ مصر السهل!</p></a>
-<a class="game-card" href="games/geography/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🌐</div><h3>لعبة الجغرافيا</h3><p>تحدي الجغرافيا • عواصم ودول وبحار!</p></a>
-<a class="game-card" href="games/geometry/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">📐</div><h3>لعبة الهندسة</h3><p>تحدي الهندسة • أشكال وزوايا ومساحات!</p></a>
-<a class="game-card" href="games/universe/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🌌</div><h3>لعبة الكون</h3><p>تحدي الكون • فضاء وكواكب ونجوم!</p></a>
-<a class="game-card" href="games/autobus/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🚌</div><h3>أتوبيس كومبليت</h3><p>اكتب إجابة تبدأ بالحرف!</p></a>
-<a class="game-card" href="games/pingpong/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏓</div><h3>بينج بونج</h3><p>اكسب الكمبيوتر في بينج بونج!</p></a>
-<a class="game-card" href="games/predict-card/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🃏</div><h3>توقع الكارت</h3><p>هل الكارت القادم أعلى أم أقل؟ توقع صح واكسب النقطة!</p></a>
-<a class="game-card" href="games/volcano/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🌋</div><h3>الهروب من البركان</h3><p>اهرب من الحمم واجمع النجوم!</p></a>
-<a class="game-card" href="games/hazar-mihan/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎤💼🛠️🩺</div><h3>حزر فزر المهن</h3><p>شوف الأدوات واحزر المهنة - 100 مهنة مختلفة</p></a>
-<a class="game-card" href="games/neshan/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎯🏆🎯🎯</div><h3>لعبة النيشان</h3><p>صوّب ونشّن صح!</p></a>
-<a class="game-card" href="games/cooking-women/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">👩‍🍳👩‍🍳🍲👩‍🍳</div><h3>لعبة الطبيخ للسيدات</h3><p>تحدي الطبيخ • أكلات مصرية وحلويات!</p></a>
-<a class="game-card" href="games/ludo/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎲</div><h3>اللودو</h3><p>لعبة العيلة - وصل للنهاية الأول واكسب!</p></a>
-<a class="game-card" href="games/flappy/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🐦</div><h3>لعبة الطائر</h3><p>طير بين الأنابيب!</p></a>
-<a class="game-card" href="games/fruit/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🍉💣🥝</div><h3>تقطيع الفواكه</h3><p>قطّع الفاكهة اللي بتطير - اوعى القنبلة!</p></a>
-<a class="game-card" href="games/hazar-madrasa/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏫</div><h3>حزر فزر أي حاجة في المدرسة</h3><p>ايه هو؟ شوف الصورة والأدوات واحزر - 100 حاجة</p></a>
-<a class="game-card" href="games/breakout/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🧱</div><h3>تكسير الطوب</h3><p>كسر كل الطوب بالمضرب!</p></a>
-<a class="game-card" href="games/xo/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">❌⭕</div><h3>لعبة X-O</h3><p>تحدى الكمبيوتر!</p></a>
-<a class="game-card" href="games/domino/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🁫🁫🎴🁫🁫</div><h3>الدومينو</h3><p>أشهر لعبة قهاوي في مصر - العب ضد الكمبيوتر!</p></a>
-<a class="game-card" href="games/boxing/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🥊👊💪🤜</div><h3>لعبة الملاكمة</h3><p>أحمد ضد الكمبيوتر - اضرب واكسب!</p></a>
-<a class="game-card" href="games/spot-diff/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🕵️‍♀️🖼️↔️🖼️</div><h3>الفرق بين الصورتين</h3><p>ركز واكتشف الاختلافات!</p></a>
-<a class="game-card" href="games/slot/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎰</div><h3>ماكينة الحظ</h3><p>لف وجرب حظك واكسب الجايزة!</p></a>
-<a class="game-card" href="games/pizza/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🍕</div><h3>لعبة البيتزا</h3><p>اعمل البيتزا بسرعة قبل ما الزبون يمشي!</p></a>
-<a class="game-card" href="games/snakes-ladders/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🪜🐍</div><h3>السلم والثعبان</h3><p>العب ووصل للـ 100!</p></a>
-<a class="game-card" href="games/puzzle/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🧩</div><h3>لعبة البازل</h3><p>رتب الأرقام من 1 لـ 8!</p></a>
-<a class="game-card" href="games/penalty/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">⚽</div><h3>ركلات الترجيح</h3><p>سجل 5 أهداف!</p></a>
-<a class="game-card" href="games/basketball/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏀</div><h3>رمي السلة</h3><p>سجل أكتر عدد من الأهداف!</p></a>
-<a class="game-card" href="games/jari-neon/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🤸🏃‍♂️🤾🤸‍♂️</div><h3>الجري والقفز</h3><p>اجري في مدينة النيون واقفز فوق الحواجز</p></a>
-<a class="game-card" href="games/hazar-aklat/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🍽️</div><h3>حزر فزر الأكلات</h3><p>ايه هو؟ شوف المكونات واحزر الأكلة - 100 أكلة</p></a>
-<a class="game-card" href="games/target/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏹🎯🏹</div><h3>التصويب على الأعداء</h3><p>دوس على البالونات!</p></a>
-<a class="game-card" href="games/coloring/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🖌️🎨🖍️</div><h3>تلوين الأشكال</h3><p>لون الرسمة بألوانك!</p></a>
-<a class="game-card" href="games/memory-numbers/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">1️⃣2️⃣3️⃣4️⃣</div><h3>ذاكرة الأرقام</h3><p>اختبر قوة ذاكرتك!</p></a>
-<a class="game-card" href="games/war-cards/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">♤♡♢♧</div><h3>حرب الكوتشينة</h3><p>أنت ضد الكمبيوتر! الكارت الأعلى بيكسب النقطة!</p></a>
-<a class="game-card" href="games/burger/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🍔</div><h3>تحضير البرجر</h3><p>جهز البرجر بالترتيب!</p></a>
-<a class="game-card" href="games/planets/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">☀️🔴🟠🪐</div><h3>ترتيب الكواكب</h3><p>رتب الكواكب من الشمس!</p></a>
-<a class="game-card" href="games/astronaut/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb"><img src="logo.png" onerror="this.onerror=null;this.src='https://ahmed-tv.github.io/My-games/logo.png'" alt=""></div><h3>أحمد رائد الفضاء</h3><p>انقذ رواد الفضاء واضرب الكائن الفضائي!</p></a>
-<a class="game-card" href="games/sliding-puzzle/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🖼️</div><h3>تجميع الصورة</h3><p>رتب الصور الفنية!</p></a>
-<a class="game-card" href="games/dino-ball/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🦖⚽</div><h3>الديناصور المتكور</h3><p>ديناصور كورة بيلم البيض الملون وبيهرب من الديناصور الكبير!</p></a>
-<a class="game-card" href="games/build-house/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏠</div><h3>بناء منزل</h3><p>ابنِ أطول منزل!</p></a>
-<a class="game-card" href="games/fishing/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎣🐟🐠</div><h3>صيد السمك</h3><p>اصطاد أكتر سمك!</p></a>
-<a class="game-card" href="games/speed-tap/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">⚡</div><h3>اختبر سرعتك</h3><p>دوس أسرع عدد من المرات!</p></a>
-<a class="game-card" href="games/chess/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">♟️♞♜♛♚</div><h3>لعبة الشطرنج</h3><p>العب مع صاحبك!</p></a>
-<a class="game-card" href="games/cooking/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🍳</div><h3>لعبة الطبخ</h3><p>جهز الأطباق بالترتيب!</p></a>
-<a class="game-card" href="games/moto-racer/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏁🏍️🏍️🏍️</div><h3>لعبة الموتوسيكلات</h3><p>تفادى العربيات!</p></a>
-<a class="game-card" href="games/helicopter/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🚁🔥🚁🚁</div><h3>لعبة الهليكوبتر</h3><p>طير وتفادى العقبات!</p></a>
-<a class="game-card" href="games/wrestling/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🤼👹💪</div><h3>لعبة المصارعة</h3><p>أحمد ضد الوحش - اصارع واكسب!</p></a>
-<a class="game-card" href="games/mines/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🧨💣💣🔥</div><h3>الألغام</h3><p>فجر الألغام من غير ما تنفجر!</p></a>
-<a class="game-card" href="games/ghost/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">👻</div><h3>صائد الأشباح</h3><p>اصطاد الأشباح قبل ما تختفي - وابعد عن القنابل!</p></a>
-<a class="game-card" href="games/balloons/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎈🎈🎈🎈</div><h3>فرقعة البالونات</h3><p>فرقع أكتر بالونات!</p></a>
-<a class="game-card" href="games/categories/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">📝</div><h3>لعبة الفئات</h3><p>اكتب إجابة تبدأ بالحرف!</p></a>
-<a class="game-card" href="games/tetris/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🅃🅻🟦</div><h3>التتريس</h3><p>رص المكعبات واملى سطر كامل - واكسب!</p></a>
-<a class="game-card" href="games/maze/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🔲🌀🎮</div><h3>لعبة المتاهة</h3><p>اطلع من المتاهة بسرعة قبل ما الوقت يخلص!</p></a>
-<a class="game-card" href="games/hazar-arabiyat/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🚘</div><h3>حزر فزر العربيات</h3><p>ايه هي؟ شوف وش العربية والمواصفات واحزرها - 100 عربية</p></a>
-<a class="game-card" href="games/cats-memory/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🐱❓🐱🐱</div><h3>ذاكرة القطط</h3><p>طابق القطط!</p></a>
-<a class="game-card" href="games/diver/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🤿🦈🤿🐳</div><h3>الغواص</h3><p>اجمع اللولي وابعد عن القرش - 20 مرحلة!</p></a>
-<a class="game-card" href="games/animals/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🦁🐯🐘❓</div><h3>خمن الحيوان</h3><p>اسمع الصوت وخمن!</p></a>
-<a class="game-card" href="games/war/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🪖🛡️💣</div><h3>لعبة حرب</h3><p>دمر الأعداء!</p></a>
-<a class="game-card" href="games/hazar-adawat/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🪒🧰✂️🪛</div><h3>حزر فزر الأدوات</h3><p>ايه هو؟ شوف الاستخدام واحزر الأداة - 100 أداة</p></a>
-<a class="game-card" href="games/candy-basket/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🧺</div><h3>سلة الحلوى</h3><p>حرك السلة ولم الحلوى!</p></a>
-<a class="game-card" href="games/cheese-runner/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🐭🐀🧀🐀</div><h3>الفأر والجبنة</h3><p>اجمع الجبنة وابعد عن القطط!</p></a>
-<a class="game-card" href="games/farm/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🌾</div><h3>مزرعة أحمد</h3><p>ازرع واسقي واحصد واطرد الغراب!</p></a>
-<a class="game-card" href="games/tawla/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎲🎲</div><h3>الطاولة</h3><p>أشهر لعبة في مصر - العب ضد الكمبيوتر!</p></a>
-<a class="game-card" href="games/hazar-hayawanat/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🦁🦓🐘🦌</div><h3>حزر فزر الحيوانات</h3><p>ايه هو؟ شوف الصورة والأدوات واحزر الحيوان - 100 حيوان</p></a>
-<a class="game-card" href="games/womens-health/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">👩💗🩺👩</div><h3>لعبة صحة المرأة</h3><p>تحدي صحة المرأة • تغذية ووقاية وصحة عامة!</p></a>
-<a class="game-card" href="games/hazar-dowal/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">❓🇪🇬🌍❓</div><h3>حزر فزر الدول</h3><p>ايه هي؟ شوف العلم والمواصفات واحزر الدولة - 100 دولة</p></a>
-<a class="game-card" href="games/earth/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🌍↻</div><h3>لف الكوكب</h3><p>لف الأرض واجمع النجوم وابعد عن النيازك - 10 مراحل!</p></a>
-<a class="game-card" href="games/kanz-fara3na/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">☥⚰️💎𓂀</div><h3>كنز الفراعنة</h3><p>احفر 3 مرات - ودور على 50 رمز فرعوني!</p></a>
-<a class="game-card" href="games/pharaohs/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">𓆣𓋹𓁛𓀀𓅓𓇋</div><h3>أسئلة الفراعنة</h3><p>100 سؤال عن الحضارة الفرعونية!</p></a>
-<a class="game-card" href="games/pyramid-target/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">▲▲▲</div><h3>بناء الهرم</h3><p>نزل الحجر جوه المربع وابني هرم بجد!</p></a>
-<a class="game-card" href="games/logo-hero/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb"><img src="logo.png" onerror="this.onerror=null;this.src='https://ahmed-tv.github.io/My-games/logo.png'" alt=""></div><h3>أحمد بطل خارق</h3><p>انقذ الناس قبل الوحش!</p></a>
-<a class="game-card" href="games/countries/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🗺️🌐🧭📍</div><h3>لعبة الدول</h3><p>780 سؤال • العاصمة والعملة والقارة والشهرة</p></a>
-<a class="game-card" href="games/ahmed-cars/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🚙🏎️🚕</div><h3>لعبة عربيات أحمد</h3><p>اهرب من العربيات واجمع النجوم والبنزين!</p></a>
-<a class="game-card" href="games/ahmed-run/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏃‍♂️🏁</div><h3>لعبة الجري والمغامرة</h3><p>اجري على مهلك ولم العملات!</p></a>
-<a class="game-card" href="games/minecraft/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🧱</div><h3>لعبة البناء والتكسير</h3><p>اكسر وابني عالمك بنفسك!</p></a>
-<a class="game-card" href="games/huroof/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">أ ب ت</div><h3>لعبة الحروف الطايرة</h3><p>الحرف بيطير فوق - دوس على الصورة اللي بتبدأ بيه</p></a>
-<a class="game-card" href="games/train/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🚂</div><h3>سباق القطار</h3><p>سوق القطر وعدي بين القطرات ولم النجوم!</p></a>
-<a class="game-card" href="games/ramadan/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏮🌙</div><h3>لعبة رمضان</h3><p>أحمد عبدالعزيز • رمضان كريم</p></a>
-<a class="game-card" href="games/car-chase/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🚌🚚🚑🚓</div><h3>مطاردة العربيات</h3><p>اهرب من العربيات ولم الفلوس ودوس بنزين!</p></a>
-<a class="game-card" href="games/piano/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎹</div><h3>لعبة البيانو</h3><p>اعزف كل النوتات والأغاني!</p></a>
-<a class="game-card" href="games/eye-test/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🕶️🔍👀</div><h3>اختبر نظرك</h3><p>لاقي المختلف قبل الوقت ما يخلص!</p></a>
-<a class="game-card" href="games/foods/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🥘🍲🍛</div><h3>لعبة الأكلات</h3><p>200 سؤال • 40 أكلة مصرية • البلد والمكون والوجبة</p></a>
-<a class="game-card" href="games/candy/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🍬</div><h3>لعبة الحلوى</h3><p>وصل 3 زي بعض • 30 حركة!</p></a>
-<a class="game-card" href="games/colors-shapes/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🔻🔸🎨✨</div><h3>لعبة الألوان والأشكال</h3><p>200 سؤال • ألوان وخلط وأشكال!</p></a>
-<a class="game-card" href="games/letters-words/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🔤✏️</div><h3>لعبة الحروف والكلمات</h3><p>200 سؤال • حروف وكلمات ومعاني!</p></a>
-<a class="game-card" href="games/professions/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">👨‍⚕️👨‍🌾👨‍🔧👮‍♂️</div><h3>لعبة المهن</h3><p>200 سؤال • الأداة والمكان والمهمة</p></a>
-<a class="game-card" href="games/car3d/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏁🏎️🚗🏁</div><h3>سباق السيارات</h3><p>تفادى العربيات وسوق بسرعة!</p></a>
-<a class="game-card" href="games/cars/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🚗🚗🔧</div><h3>لعبة الخبرة في العربيات</h3><p>200 سؤال • البلد والموديل والشعار</p></a>
-<a class="game-card" href="games/sudoku/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🔢</div><h3>لعبة السودوكو</h3><p>3 مراحل • سهلة ومتوسطة وصعبة • رتب الأرقام وخلص الجدول</p></a>
-<a class="game-card" href="games/zakaa-300/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🧐💡</div><h3>لعبة الذكاء</h3><p>300 سؤال ذكاء • أرقام وألغاز وأشكال وكلمات</p></a>
-<a class="game-card" href="games/doctor/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🩺👨‍⚕️💉💊</div><h3>لعبة كلام في الطب</h3><p>اتعلم كلام الدكاترة واكسب ⭐</p></a>
-<a class="game-card" href="games/world-peace/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🤝🌍🕊️</div><h3>لعبة السلام العالمي</h3><p>100 سؤال عن السلام بين الشعوب • حمامة وسلام وتعايش!</p></a>
-<a class="game-card" href="games/peace-wheel/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎡🤝🌍🕊️</div><h3>عجلة السلام العالمي</h3><p>لف العجلة واكتشف رسالتك للسلام والمحبة!</p></a>
-<a class="game-card" href="games/peace-dove/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🕊️🌿🕊️</div><h3>حمام السلام</h3><p>اضغط على الحمام اللي بيطير • كل حمامة = +10 نقاط • 60 ثانية!</p></a>
-<a class="game-card" href="games/snake/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🐍🍎</div><h3>لعبة الثعبان</h3><p>كل تفاحة بتطول الثعبان وتزود النقاط</p></a>
-<a class="game-card" href="games/music/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🎶🎵🎼🎸</div><h3>لعبة الموسيقى</h3><p>دوس على النوتة في وقتها • بيانو حقيقي • كومبو 🔥</p></a>
-<a class="game-card" href="games/ahly/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🦅🔴</div><h3>النادي الأهلي</h3><p>300 سؤال • الجدد والأساطير • الأهلي فوق الجميع</p></a>
-<a class="game-card" href="games/zamalek/index.html"><div class="card-name">𓇋 𓎟 𓅓 𓂧  •  𓂧 𓃥 𓇋 𓇋 𓏏 𓇋 𓏏</div><div class="game-thumb">🏹⚪</div><h3>نادي الزمالك</h3><p>300 سؤال • الجدد والأساطير • مدرسة الفن والهندسة</p></a>
-</div><script>
-var a1=new Audio('sounds/ahla.mp3');var a2=new Audio('sounds/ebda.mp3');
-function playVoice(){try{a1.play().then(function(){a1.onended=function(){a2.play();};}).catch(function(){/* wait tap */});}catch(e){}}
-playVoice();
-document.addEventListener('click',function(){playVoice();},{once:true});
-document.addEventListener('touchstart',function(){playVoice();},{once:true});
-</script>
-<script>
-document.addEventListener('DOMContentLoaded',function(){
-  var cards=document.querySelectorAll('.game-card');
-  cards.forEach(function(c,i){
-    if(i>0){
-      var sep=document.createElement('div');
-      sep.className='phara-sep';
-      sep.textContent='𓂀 𓆣 𓋹  𓅓  𓋹 𓆣 𓂀';
-      c.parentNode.insertBefore(sep,c);
-    }
-  });
-});
-</script>
 </body></html>
