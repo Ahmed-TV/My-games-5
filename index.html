@@ -190,4 +190,10 @@ body{overflow-x:hidden;max-width:100vw;background:#1A0B2E;background-attachment:
 <a class="planet-card" href="games/zamalek/index.html"><div class="card-name">أحمد عبدالعزيز - Ahmed TV</div><div class="planet">🏹⚪</div><h3>نادي الزمالك</h3><p>300 سؤال • الجدد والأساطير • مدرسة الفن والهندسة</p><div class="flame">🔥</div></a>
 </div>
 
-</body></html>
+<script>
+var a1=new Audio('sounds/ahla.mp3');var a2=new Audio('sounds/ebda.mp3');
+function playVoice(){try{a1.play().then(function(){a1.onended=function(){a2.play();};}).catch(function(){});}catch(e){}}
+playVoice();
+document.addEventListener('click',function(){playVoice();},{once:true});
+document.addEventListener('touchstart',function(){playVoice();},{once:true});
+</script></body></html>
